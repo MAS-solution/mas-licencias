@@ -65,7 +65,7 @@ input,select{width:100%;font:inherit;padding:11px 12px;border:1px solid var(--li
 const SB_URL='https://mpfrcnrdlyjmrlxpttrb.supabase.co';
 const SB_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1wZnJjbnJkbHlqbXJseHB0dHJiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQ5NjIxNzUsImV4cCI6MjExMDUzODE3NX0.SNBQTpLdnd_M5NxgrNO1xnwiaVbesR05tMqdLTvGX4Q';
 const sb=supabase.createClient(SB_URL,SB_KEY);
-const APP_URL='https://mas-solution.github.io/mas-consultorios-online/';
+const APP_URL='https://consultorios.mas-web.com.ar/';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
